@@ -1,5 +1,5 @@
 //@version=6
-indicator("Signal Counter Demo", overlay=true)
+indicator("Signal Counter Demo", overlay=false)
 
 signal = close > close[1]
 
