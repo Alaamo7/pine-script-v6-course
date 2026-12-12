@@ -14,7 +14,7 @@ The full "Simple Trend & Momentum" (STM) indicator, 41 lines, identical characte
 On 2026-12-12 the code blocks in the two blog posts were corrected: lesson 16.3 printed 6 lines that called variables it never defined (`fastEma`, `slowEma`, `upColor`, `downColor`, `bgCol`), and lesson 16.4 printed 2 lines with no logic. Both posts now print the full script, and this file is that corrected version.
 
 - Blog: https://pinescript-v6-ar.blogspot.com/2026/12/163.html and https://pinescript-v6-ar.blogspot.com/2026/12/164.html
-- Verification: copied from the working 16.2 script and checked for Pine v6 syntax. It was not re-run in the TradingView Pine Editor after the blog fix, because the editor rejected multi-line paste in that session, so compile confirmation is still pending.
+- Verification: compiled in the TradingView Pine Editor on 2026-12-12 with no CE errors, and the indicator drew on the chart with BUY/SELL signals.
 
 ## Not uploaded yet
 
